@@ -1,2 +1,19 @@
-# Sistema-Acad-mico
-Sistema acadêmico desenvolvido em Java com integração ao MySQL. Permite gerenciar alunos, professores, disciplinas e notas, realizando operações de cadastro, consulta, atualização e exclusão (CRUD). Utiliza JDBC para conexão com o banco de dados, aplicando conceitos de POO e persistência de dados.
+# Sistema Acadêmico Java
+
+Projeto desenvolvido em Java simulando operações de sistema acadêmico com cadastro de alunos, notas e boletim.
+
+## Funcionalidades
+- Cadastro do aluno
+- Consulta do Aluno
+- Cadastro de Curso
+- Cadastro de Notas e Faltas
+- Boletim de Notas
+
+## Tecnologias
+- Java
+- SQL
+- Eclipse
+
+## Autores
+Grupo Java_code
+
